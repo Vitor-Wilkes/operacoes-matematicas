@@ -6,3 +6,9 @@ let num2 = Number(prompt("Qual o segundo numero")); //Variável que guarda o seg
 let result = num1 / num2; //Variável que guarda o resultado
 
 alert(`O resultado da divisão de ${num1} por ${num2} é igual a ${result}`); //alerta final que informa o resultado
+
+alert("Essa etapa é destinada a multiplicação"); //alerta inicial para comunicar a operação
+let num3 = Number(prompt("Digite o primeiro número: ")); //foi definido a primeira variável da operação
+let num4 = Number(prompt("Digite o segundo número: ")); //foi definido a segunda variável da operação
+let multiplicação = num3 * num4; //foi realizada a operação de multiplicação com as duas variáveis
+alert(`A multiplicação de ${num3} com ${num4} é igual a ${multiplicação}`); //alerta final que informa o resultado
