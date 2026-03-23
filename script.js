@@ -1,3 +1,5 @@
+alert("Essa é a etapa da subtração.")
+
 let num1 = Number(prompt("Insira o primeiro número: "));
 let num2 = Number(prompt("Insira o segundo número: "));
 
