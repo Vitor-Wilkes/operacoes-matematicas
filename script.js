@@ -1,3 +1,5 @@
+alert(`Essa é a etapa da adição`);
+
 let number1 = Number(prompt("Insira primeiro número"));
 let number2 = Number(prompt("Insira o segundo número"));
 
