@@ -21,3 +21,12 @@ let num6 = Number(prompt("Insira o segundo número: ")); // Variável que indica
 let resul = num5 - num6; // Variável para o resultado da operação.
 
 alert(`O número ${num5} menos o número ${num6} é igual a ${resul}.`); // Alerta para mostrar os números utilizados e o resultado da operação.
+
+alert(`Essa é a etapa da adição`); // Alert inicial para indicar a etapa
+
+let number1 = Number(prompt("Insira primeiro número")); // Váriavel que indica qual é o primeiro número da soma
+let number2 = Number(prompt("Insira o segundo número")); // Váriavel wue indica qual é o segundo número da soma
+
+let resultado = number1 + number2 // Váriavel wue indica qual será o resultado da soma
+
+alert(`o número ${number1} somado com o número ${number2} é igual a ${resultado}`); // Variavel que mostra o resultado utilizando a operação da adição
