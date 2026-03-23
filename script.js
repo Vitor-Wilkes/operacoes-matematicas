@@ -1,3 +1,5 @@
+alert("Essa etapa é destinada para a divisão");
+
 let num1 = Number(prompt("Qual o primeiro numero"));
 let num2 = Number(prompt("Qual o segundo numero"));
 
