@@ -12,3 +12,12 @@ let num3 = Number(prompt("Digite o primeiro número: ")); //foi definido a prime
 let num4 = Number(prompt("Digite o segundo número: ")); //foi definido a segunda variável da operação
 let multiplicação = num3 * num4; //foi realizada a operação de multiplicação com as duas variáveis
 alert(`A multiplicação de ${num3} com ${num4} é igual a ${multiplicação}`); //alerta final que informa o resultado
+
+alert("Essa é a etapa da subtração."); // Alerta para indicar a etapa da operação atual.
+
+let num5 = Number(prompt("Insira o primeiro número: ")); // Variável que indica o número solicitado.
+let num6 = Number(prompt("Insira o segundo número: ")); // Variável que indica o número solicitado.
+
+let resul = num5 - num6; // Variável para o resultado da operação.
+
+alert(`O número ${num5} menos o número ${num6} é igual a ${resul}.`); // Alerta para mostrar os números utilizados e o resultado da operação.
